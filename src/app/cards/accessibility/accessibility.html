@@ -1,0 +1,30 @@
+<rux-card>
+<h3>Contrast Checker</h3>
+
+  <div class="contrast-controls">
+    <div class="contrast-control">
+      <label for="foreground-color">Foreground</label>
+      <input id="foreground-color" type="color" [value]="foreground()" (input)="foreground.set($any($event.target).value)" />
+    </div>
+
+    <div class="contrast-control">
+      <label for="background-color">Background</label>
+      <input id="background-color" type="color" [value]="background()" (input)="background.set($any($event.target).value)" />
+    </div>
+
+    <div class="contrast-control">
+      <span>Contrast</span>
+      <rux-tag [status]="wcagLevel() === 'Fail' ? 'fail' : 'pass'">
+          {{ contrastRatio() }}:1
+      </rux-tag>
+    </div>
+    <output
+      class="contrast-preview"
+      [style.background]="background()"
+      [style.color]="foreground()"
+    >
+      {{ sampleText() }}
+    </output>
+  </div>
+  
+</rux-card>

@@ -1,0 +1,44 @@
+<rux-card>
+  <h3>Typography Foundations</h3>
+
+  <p>
+    Astro UXDS typography is organized into Display Headings,
+    Headings, and Body styles. These are token-driven classes
+    provided by the design system.
+  </p>
+
+  <div class="preview-area">
+    <p [class]="selectedStyle()">
+      {{ previewText() }}
+    </p>
+  </div>
+
+  <rux-accordion>
+    <rux-accordion-item>
+      <div slot="label">Display</div>
+      <app-typography-table
+        [rows]="displayRows"
+        [selectedStyle]="selectedStyle"
+        [selectStyle]="selectStyle"
+      />
+    </rux-accordion-item>
+
+    <rux-accordion-item>
+      <div slot="label">Headings</div>
+      <app-typography-table
+        [rows]="headingRows"
+        [selectedStyle]="selectedStyle"
+        [selectStyle]="selectStyle"
+      />
+    </rux-accordion-item>
+    
+    <rux-accordion-item>
+      <div slot="label">Body</div>
+      <app-typography-table
+        [rows]="bodyRows"
+        [selectedStyle]="selectedStyle"
+        [selectStyle]="selectStyle"
+      />
+    </rux-accordion-item>
+  </rux-accordion>
+</rux-card>

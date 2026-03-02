@@ -1,0 +1,39 @@
+.preview-area {
+  padding: var(--spacing-3);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-base);
+  background-color: var(--color-background-surface-default);
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  /* Improves scrolling behavior on touch devices */
+  -webkit-overflow-scrolling: touch;
+}
+
+.typography-table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--spacing-12);
+}
+
+.typography-table th,
+.typography-table td {
+  white-space: nowrap;
+}
+
+.typography-table th {
+  text-align: left;
+  padding: var(--spacing-4);
+  border-bottom: 1px solid var(--color-border-default);
+  font-weight: var(--font-weight-bold);
+}
+
+.typography-table td {
+  padding: var(--spacing-4);
+  border-bottom: 1px solid var(--color-border-subtle);
+}

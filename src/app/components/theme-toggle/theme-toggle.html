@@ -1,0 +1,11 @@
+<div class="toggle-label">
+  <rux-switch
+    name="theme-toggle"
+    id="theme-toggle"
+    [checked]="theme() === 'dark'"
+    (ruxchange)="toggleTheme()"
+  />
+  <label for="theme-toggle">
+    <rux-tag>{{ theme() | titlecase }}</rux-tag>
+  </label>
+</div>

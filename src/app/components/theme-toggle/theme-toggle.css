@@ -1,0 +1,12 @@
+.toggle-label {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  align-items: center;
+  width: max-content;
+    span {
+      padding-bottom: 1rem;
+    }
+
+}
+
